@@ -155,16 +155,16 @@ The Power BI dashboard presents an overview of student learning and academic per
 - Comparisons by course, programme, term, or cohort.
 
 ### Dashboard Image
-![Dashboard](images/Dashboard.png)
+<img width="1322" alt="Dashboard Image" src="./images/Dashboard.png" />
 
 ### Academic Overview
-![Academic Overview](images/Academic_Overview.png)
+<img width="1337" alt="Academic Overview" src="./images/Academic_Overview.png" />
 
 ### Attendance and Engagement
-![Attendance and Engagement](images/Attendance_Engagement.png)
+<img width="1326" alt="Attendance and Engagement" src="./images/Attendance_Engagement.png" />
 
 ### Assessment and Performance
-![Assessment and Performance](images/Assessment_Performance.png)
+<img width="1322" alt="Assessment and Performance" src="./images/Assessment_Performance.png" />
 
 ## 8. Tools and Technologies
 
