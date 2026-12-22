@@ -155,16 +155,16 @@ The Power BI dashboard presents an overview of student learning and academic per
 - Comparisons by course, programme, term, or cohort.
 
 ### Dashboard Image
-<img width="1322" alt="Dashboard Image" src="C:\Users\prajy\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-12-22 113839.png" />
+<img width="1322" alt="Dashboard Image" src="https://github.com/user-attachments/assets/49eedd6d-c449-404a-b14c-c46313ebc7d5" />
 
 ### Academic Overview
-<img width="1337" alt="Academic Overview" src="C:\Users\prajy\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-12-22 113957.png" />
+<img width="1337" alt="Academic Overview" src="https://github.com/user-attachments/assets/73a61a4c-28c1-41c5-b6a3-5a48ef336c2c" />
 
 ### Attendance and Engagement
-<img width="1326" alt="Attendance and Engagement" src="C:\Users\prajy\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-12-22 114111.png" />
+<img width="1326" alt="Attendance and Engagement" src="https://github.com/user-attachments/assets/0a1450bc-17ae-4d61-8305-e45128e47126" />
 
 ### Assessment and Performance
-<img width="1322" alt="Assessment and Performance" src="C:\Users\prajy\OneDrive\Desktop\Pictures\Screenshots\Screenshot 2026-12-22 114156.png" />
+<img width="1322" alt="Assessment and Performance" src="https://github.com/user-attachments/assets/a654d7c4-13c5-4fe5-8799-12af84f7101a" />
 
 ## 8. Tools and Technologies
 
